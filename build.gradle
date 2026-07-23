@@ -1,7 +1,6 @@
 plugins {
     id 'application'
     alias(libs.plugins.openjfx)
-    id 'bisq.post-build'
     id 'com.github.johnrengelman.shadow' version '7.1.2'
 }
 
@@ -14,12 +13,12 @@ group 'bisq'
 version = file("bisq/desktop/src/main/resources/version.txt").text.trim()
 
 application {
-    project.mainClassName = 'bisq.monitor.AppChooserMain'
+    mainClass = 'bisq.monitor.AppChooserMain'
 }
 
 java {
     toolchain {
-        languageVersion.set(JavaLanguageVersion.of(11))
+        languageVersion.set(JavaLanguageVersion.of(21))
     }
 }
 
@@ -29,7 +28,7 @@ jar.manifest.attributes(
 )
 
 javafx {
-    version = '11.0.2'
+    version = '21.0.10'
     modules = ['javafx.controls']
 }
 
@@ -78,11 +77,6 @@ dependencies {
     testAnnotationProcessor libs.lombok
     testCompileOnly libs.lombok
     testImplementation libs.junit.jupiter
-}
-
-clean.doFirst {
-    // Remove the project root level 'bisq-*' scripts and 'lib' dir generated at the end of the assemble task.
-    delete fileTree(dir: projectDir, include: ['bisq-monitor', 'bisq-monitor.bat']), 'lib'
 }
 
 test {

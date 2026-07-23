@@ -31,6 +31,3 @@ deploy
 .localnet
 /.run
 monitor.properties
-
-/bisq-gradle/out/*
-
