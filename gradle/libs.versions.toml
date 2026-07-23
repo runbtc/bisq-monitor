@@ -4,48 +4,45 @@
 # Convention: mark all versions using 'strictly'. This ensures only one version is allowed in the dependency tree, even
 # when multiple versions are attempted to be brought in as transitive dependencies of other requirements.
 [versions]
+apache-commons-compress-lib = { strictly = '1.28.0' }
+bitcoinj = { strictly = '6c32c0629d4ac7ecc95889eb1a46fa0d77a4e15a' }
+failsafe-lib = { strictly = '3.3.2' }
+google-findbugs = { strictly = '3.0.2' }
+google-gson = { strictly = '2.14.0' }
 guava-lib = { strictly = '33.6.0-jre' }
 guice-lib = { strictly = '6.0.0' }
+jsocks-lib = { strictly = '43b004b' }
+jtorctl-lib = { strictly = 'b2a172f' }
 junit-jupiter-lib = { strictly = '6.0.3' }
 logback-lib = { strictly = '1.5.32' }
 lombok-lib = { strictly = '1.18.46' }
-netlayer-lib = { strictly = '09c287b4573020a19f84507cb4fbbc9e78001383' }
 openjfx-plugin = { strictly = '0.1.0' }
+protobuf = { strictly = '3.25.8' }
 slf4j-lib = { strictly = '2.0.17' }
 spark-lib = { strictly = '2.9.4' }
-failsafe-lib = { strictly = '3.3.2' }
-google-gson = { strictly = '2.14.0' }
-google-findbugs = { strictly = '3.0.2' }
-protobuf = { strictly = '3.25.8' }
-bitcoinj = { strictly = '6c32c0629d4ac7ecc95889eb1a46fa0d77a4e15a' }
-apache-commons-compress-lib = { strictly = '1.28.0' }
 tukaani-lib = { strictly = '1.12' }
-jsocks-lib = { strictly = '43b004b' }
-jtorctl-lib = { strictly = 'b2a172f' }
 
 # Referenced in subproject's build.gradle > dependencies block in the form 'implementation libs.guava'
 # Note: keys can contain dash (protobuf-java) but the dash is replaced by dot when referenced
 # in a build.gradle ('implementation libs.protobuf.java')
 [libraries]
+apache-commons-compress = { module = 'org.apache.commons:commons-compress', version.ref = 'apache-commons-compress-lib' }
+bitcoinj = { module = "com.github.bisq-network:bitcoinj", version.ref = "bitcoinj" }
+failsafe = { module = 'dev.failsafe:failsafe', version.ref = 'failsafe-lib' }
+google-findbugs = { module = "com.google.code.findbugs:jsr305", version.ref = "google-findbugs" }
+google-gson = { module = "com.google.code.gson:gson", version.ref = "google-gson" }
 guava = { module = 'com.google.guava:guava', version.ref = 'guava-lib' }
 guice = { module = 'com.google.inject:guice', version.ref = 'guice-lib' }
-junit-jupiter = { module = 'org.junit.jupiter:junit-jupiter', version.ref = 'junit-jupiter-lib' }
-logback-core = { module = 'ch.qos.logback:logback-core', version.ref = 'logback-lib' }
-logback-classic = { module = 'ch.qos.logback:logback-classic', version.ref = 'logback-lib' }
-lombok = { module = 'org.projectlombok:lombok', version.ref = 'lombok-lib' }
-netlayer-tor = { module = 'com.github.bisq-network.netlayer:tor', version.ref = 'netlayer-lib' }
-netlayer-tor-native = { module = 'com.github.bisq-network.netlayer:tor.native', version.ref = 'netlayer-lib' }
-slf4j-api = { module = 'org.slf4j:slf4j-api', version.ref = 'slf4j-lib' }
-spark-core = { module = 'com.sparkjava:spark-core', version.ref = 'spark-lib' }
-failsafe = { module = 'dev.failsafe:failsafe', version.ref = 'failsafe-lib' }
-google-gson = { module = "com.google.code.gson:gson", version.ref = "google-gson" }
-google-findbugs = { module = "com.google.code.findbugs:jsr305", version.ref = "google-findbugs" }
-protobuf-java = { module = "com.google.protobuf:protobuf-java", version.ref = "protobuf" }
-bitcoinj = { module = "com.github.bisq-network:bitcoinj", version.ref = "bitcoinj" }
-apache-commons-compress = { module = 'org.apache.commons:commons-compress', version.ref = 'apache-commons-compress-lib' }
-tukaani = { module = 'org.tukaani:xz', version.ref = 'tukaani-lib' }
 jsocks = { module = 'com.github.bisq-network:jsocks', version.ref = 'jsocks-lib' }
 jtorctl = { module = 'com.github.bisq-network:jtorctl', version.ref = 'jtorctl-lib' }
+junit-jupiter = { module = 'org.junit.jupiter:junit-jupiter', version.ref = 'junit-jupiter-lib' }
+logback-classic = { module = 'ch.qos.logback:logback-classic', version.ref = 'logback-lib' }
+logback-core = { module = 'ch.qos.logback:logback-core', version.ref = 'logback-lib' }
+lombok = { module = 'org.projectlombok:lombok', version.ref = 'lombok-lib' }
+protobuf-java = { module = "com.google.protobuf:protobuf-java", version.ref = "protobuf" }
+slf4j-api = { module = 'org.slf4j:slf4j-api', version.ref = 'slf4j-lib' }
+spark-core = { module = 'com.sparkjava:spark-core', version.ref = 'spark-lib' }
+tukaani = { module = 'org.tukaani:xz', version.ref = 'tukaani-lib' }
 
 [bundles]
 
