@@ -15,6 +15,7 @@ slf4j-lib = { strictly = '2.0.17' }
 spark-lib = { strictly = '2.9.4' }
 failsafe-lib = { strictly = '3.3.2' }
 google-gson = { strictly = '2.14.0' }
+google-findbugs = { strictly = '3.0.2' }
 protobuf = { strictly = '3.25.8' }
 bitcoinj = { strictly = '6c32c0629d4ac7ecc95889eb1a46fa0d77a4e15a' }
 apache-commons-compress-lib = { strictly = '1.28.0' }
@@ -38,6 +39,7 @@ slf4j-api = { module = 'org.slf4j:slf4j-api', version.ref = 'slf4j-lib' }
 spark-core = { module = 'com.sparkjava:spark-core', version.ref = 'spark-lib' }
 failsafe = { module = 'dev.failsafe:failsafe', version.ref = 'failsafe-lib' }
 google-gson = { module = "com.google.code.gson:gson", version.ref = "google-gson" }
+google-findbugs = { module = "com.google.code.findbugs:jsr305", version.ref = "google-findbugs" }
 protobuf-java = { module = "com.google.protobuf:protobuf-java", version.ref = "protobuf" }
 bitcoinj = { module = "com.github.bisq-network:bitcoinj", version.ref = "bitcoinj" }
 apache-commons-compress = { module = 'org.apache.commons:commons-compress', version.ref = 'apache-commons-compress-lib' }

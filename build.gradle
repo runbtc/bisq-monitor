@@ -50,6 +50,7 @@ dependencies {
     implementation libs.guice
     implementation libs.failsafe
     implementation libs.google.gson
+    implementation libs.google.findbugs
     implementation libs.protobuf.java
     implementation libs.spark.core
     implementation libs.apache.commons.compress
