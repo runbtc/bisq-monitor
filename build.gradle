@@ -32,7 +32,7 @@ javafx {
     modules = ['javafx.controls']
 }
 
-configurations.all {
+configurations.configureEach {
     exclude group: 'io.grpc'
     distZip.enabled = true
     distTar.enabled = false
